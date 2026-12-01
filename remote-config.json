@@ -1,0 +1,15 @@
+{
+  "ads": {
+    "graceMinutes": 10,
+    "interstitialEnabled": true,
+    "interstitialFromSession": 2,
+    "interstitialGapSec": 90,
+    "bannerEnabled": true,
+    "appOpenEnabled": true,
+    "appOpenFromSession": 2,
+    "appOpenMinBackgroundSec": 60,
+    "appOpenCooldownHours": 4,
+    "removeAdsOfferAfter": 3,
+    "removeAdsOfferEvery": 5
+  }
+}
